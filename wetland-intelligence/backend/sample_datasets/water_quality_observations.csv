@@ -1,0 +1,4 @@
+wetland_code,recorded_date,station_name,ph,dissolved_oxygen_mg_l,turbidity_ntu,nitrate_mg_l,phosphate_mg_l,water_temp_c
+WL-IND-001,2025-12-01,SUN-FIELD-09,7.5,6.2,39.0,7.1,0.44,25.9
+WL-KEN-001,2025-12-02,NAI-MALEWA-04,8.3,4.2,58.0,15.4,1.32,22.5
+WL-BWA-001,2025-12-03,OKA-DELTA-02,7.2,8.1,7.5,1.4,0.07,23.4

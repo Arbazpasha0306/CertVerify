@@ -1,0 +1,3 @@
+wetland_code,recorded_date,season,coverage_pct,vegetation_loss_pct,vegetation_recovery_pct,ndvi_mean,dominant_species,spatial_resolution_m
+WL-IND-002,2025-12-01,Winter,66.2,1.2,4.4,0.58,"Halophila ovalis, Phragmites karka",10
+WL-BRA-001,2025-12-02,Early Wet,55.4,6.1,2.8,0.46,"Tabebuia aurea, Eichhornia crassipes",10

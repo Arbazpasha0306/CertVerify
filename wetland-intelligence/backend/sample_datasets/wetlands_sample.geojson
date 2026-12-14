@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "name": "sample_wetland_boundaries",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "WL-IND-004",
+        "name": "Keoladeo National Park (Bharatpur)",
+        "ramsar_id": "230",
+        "country": "India",
+        "state_province": "Rajasthan",
+        "nearest_city": "Bharatpur",
+        "region": "South Asia",
+        "wetland_type": "Freshwater Seasonal Marsh",
+        "protection_status": "Ramsar Site & UNESCO World Heritage",
+        "area_km2": 29.0,
+        "baseline_area_km2": 31.5,
+        "health_status": "Moderate",
+        "health_score": 69.0,
+        "water_quality_score": 67.0,
+        "vegetation_ndvi": 0.51,
+        "encroachment_risk_score": 34.0,
+        "pollution_severity_score": 38.0,
+        "description": "Man-made and monsoon-fed freshwater bird sanctuary hosting Siberian migratory waterfowl."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [77.502, 27.142],
+            [77.542, 27.142],
+            [77.545, 27.185],
+            [77.500, 27.188],
+            [77.502, 27.142]
+          ]
+        ]
+      }
+    }
+  ]
+}

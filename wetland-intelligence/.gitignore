@@ -1,0 +1,23 @@
+# Environment
+.env
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+build/
+
+# Logs & IDE
+*.log
+.vscode/
+.idea/
+.DS_Store
